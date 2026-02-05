@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Photos & Media</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation Bar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo/Brand -->
+        <div class="flex items-center space-x-3">
+          <img src="../assets/images/lewis.png" alt="Logo" class="h-12 w-auto object-contain">
+          <a href="../index.html" class="text-2xl font-bold text-blue-600">📚 Internship Blog</a>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-8">
+          <a href="../index.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
+          <a href="blog.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Blog</a>
+          <a href="gallery.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Gallery</a>
+          <a href="about.html" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="hamburger" class="hamburger flex flex-col space-y-1 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile Navigation Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Home</a>
+        <a href="blog.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Blog</a>
+        <a href="gallery.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Gallery</a>
+        <a href="about.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12 md:py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Photo Gallery</h1>
+      <p class="text-xl opacity-90">Visual moments from the internship journey</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 py-12 md:py-20">
+    <!-- Gallery Introduction -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold mb-4 text-gray-800">Internship Highlights</h2>
+      <p class="text-gray-600 mb-8 max-w-3xl mx-auto">
+        A collection of photos and visual documentation from various internship activities, team events, and project milestones. These images capture the experience, culture, and progress throughout the 12-week program.
+      </p>
+    </div>
+
+    <!-- Gallery by Category -->
+    
+    <!-- Week 1-3: Onboarding -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">📋</span> Weeks 1-3: Onboarding & Setup
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">👥</div>
+              <p class="font-semibold">Team Meeting</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">💻</div>
+              <p class="font-semibold">Workspace Setup</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">📚</div>
+              <p class="font-semibold">Training Session</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🎯</div>
+              <p class="font-semibold">Orientation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Week 4-6: Development -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">🔧</span> Weeks 4-6: Core Development
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">⌨️</div>
+              <p class="font-semibold">Coding Session</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🔍</div>
+              <p class="font-semibold">Code Review</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🐛</div>
+              <p class="font-semibold">Debugging</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-sky-400 to-sky-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">📊</div>
+              <p class="font-semibold">Progress Report</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Week 7-9: Testing & Optimization -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">✅</span> Weeks 7-9: Testing & QA
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-lime-400 to-lime-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🧪</div>
+              <p class="font-semibold">Testing</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">⚡</div>
+              <p class="font-semibold">Optimization</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">📝</div>
+              <p class="font-semibold">Documentation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">📋</div>
+              <p class="font-semibold">QA Report</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Week 10-12: Launch & Conclusion -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">🚀</span> Weeks 10-12: Launch & Wrap-up
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-violet-400 to-violet-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🎉</div>
+              <p class="font-semibold">Launch Day</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-fuchsia-400 to-fuchsia-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🏆</div>
+              <p class="font-semibold">Achievements</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🎓</div>
+              <p class="font-semibold">Graduation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">💫</div>
+              <p class="font-semibold">Reflections</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team & Events -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">🎊</span> Team Events & Activities
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🍕</div>
+              <p class="font-semibold">Team Lunch</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🎤</div>
+              <p class="font-semibold">Presentation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">⚽</div>
+              <p class="font-semibold">Team Sports</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🎨</div>
+              <p class="font-semibold">Workshop</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workplace & Environment -->
+    <section class="mb-16">
+      <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+        <span class="text-3xl mr-3">🏢</span> Office Environment & Workspace
+      </h3>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-gray-400 to-gray-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🏗️</div>
+              <p class="font-semibold">Office Tour</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-slate-400 to-slate-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">🪑</div>
+              <p class="font-semibold">Workspace Setup</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-stone-400 to-stone-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">☕</div>
+              <p class="font-semibold">Break Room</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="w-full h-full bg-gradient-to-br from-neutral-400 to-neutral-600 flex items-center justify-center text-white text-center p-4">
+            <div>
+              <div class="text-5xl mb-2">📊</div>
+              <p class="font-semibold">Meeting Room</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Info Card -->
+    <section class="card p-8 bg-blue-50 border-2 border-blue-200">
+      <h3 class="text-2xl font-bold mb-4 text-gray-800">📸 Photo Gallery Notes</h3>
+      <p class="text-gray-600 mb-4">
+        This gallery showcases visual moments from the internship journey. While placeholder graphics are displayed here, you can replace them with actual photos by:
+      </p>
+      <ol class="list-decimal list-inside text-gray-600 space-y-2 ml-4">
+        <li>Adding image files to the <code class="bg-gray-200 px-2 py-1 rounded">assets/images</code> folder</li>
+        <li>Updating the gallery HTML to reference actual image files</li>
+        <li>Creating organized subdirectories for different weeks or categories</li>
+        <li>Adding descriptive alt text to all images for accessibility</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white mt-20">
+    <div class="footer-content">
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <!-- Weekly Blog -->
+      <div class="footer-section">
+        <h3>Weekly Documentation</h3>
+        <ul>
+          <li><a href="week1.html">Weeks 1-4</a></li>
+          <li><a href="week5.html">Weeks 5-8</a></li>
+          <li><a href="week9.html">Weeks 9-12</a></li>
+          <li><a href="blog.html">All Weeks</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Information -->
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <ul>
+          <li>
+            <a href="mailto:francisco@example.com">
+              📧 francisco@example.com
+            </a>
+          </li>
+          <li>
+            <a href="tel:+1234567890">
+              📱 +1 (234) 567-890
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank">
+              💼 LinkedIn Profile
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Additional Resources -->
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Use</a></li>
+          <li><a href="#sitemap">Sitemap</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2024 Francisco's Internship Documentation. All rights reserved.</p>
+      <p>Last Updated: January 2024</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-to-top" class="hidden fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition z-40">
+    ↑
+  </button>
+
+  <!-- Scripts -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

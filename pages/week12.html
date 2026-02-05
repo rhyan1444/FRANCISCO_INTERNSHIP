@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 12 - Reflection & Next Steps</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation Bar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo/Brand -->
+        <div class="flex items-center space-x-3">
+          <img src="../assets/images/lewis.png" alt="Logo" class="h-12 w-auto object-contain">
+          <a href="../index.html" class="text-2xl font-bold text-blue-600">Internship Blog</a>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-8">
+          <a href="../index.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
+          <a href="blog.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Blog</a>
+          <a href="about.html" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="hamburger" class="hamburger flex flex-col space-y-1 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile Navigation Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Home</a>
+        <a href="blog.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Blog</a>
+        <a href="gallery.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Gallery</a>
+        <a href="about.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Week Header -->
+  <section class="week-detail-header">
+    <div class="max-w-900 mx-auto">
+      <h1>Week 12: Reflection & Next Steps</h1>
+    </div>
+  </section>
+
+  <!-- Week Content -->
+  <div class="week-detail">
+
+    <!-- Main Content -->
+    <div class="week-detail-content">
+      <!-- Three pictures before the overview -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/34.jpeg" alt="Week 12 reflection" class="w-full h-48 object-cover">
+        </figure>
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/35.jpeg" alt="Final presentation" class="w-full h-48 object-cover">
+        </figure>
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/36.jpeg" alt="Team celebration" class="w-full h-48 object-cover">
+        </figure>
+      </div>
+
+      <p>
+        In Week 12, we spent our final week with the SPIO team, and it was an incredibly fun and memorable experience. Throughout the week, we had the chance to participate in various activities, witness behind-the-scenes work, and learn more about how the team operates. Being with them allowed us to gain hands-on experience, build connections, and truly appreciate the dedication and hard work that goes into their projects. It was a meaningful conclusion to our time with the team, leaving us with lasting memories and valuable insights.
+      </p>
+
+    </div>
+
+    <!-- Navigation to Other Weeks -->
+    <div class="flex justify-between mt-12 pt-8 border-t-2 border-gray-200">
+      <a href="week11.html" class="btn btn-secondary">← Week 11</a>
+      <a href="blog.html" class="btn btn-primary">Back to All Weeks →</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white mt-20">
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2024 Francisco's Internship Documentation. All rights reserved.</p>
+      <p>Last Updated: January 2024</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-to-top" class="hidden fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition z-40">
+    ↑
+  </button>
+
+  

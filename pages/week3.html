@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 3 - Interviewing & Shoot in Castilla</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation Bar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo/Brand -->
+        <div class="flex items-center space-x-3">
+          <img src="../assets/images/lewis.png" alt="Logo" class="h-12 w-auto object-contain">
+          <a href="../index.html" class="text-2xl font-bold text-blue-600">Internship Blog</a>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-8">
+          <a href="../index.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
+          <a href="blog.html" class="nav-link text-gray-700 hover:text-blue-600 transition">Blog</a>
+          <a href="about.html" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="hamburger" class="hamburger flex flex-col space-y-1 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+            <span class="w-6 h-0.5 bg-gray-700"></span>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile Navigation Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Home</a>
+        <a href="blog.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Blog</a>
+        <a href="gallery.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">Gallery</a>
+        <a href="about.html" class="nav-link block py-2 text-gray-700 hover:text-blue-600">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Week Header -->
+  <section class="week-detail-header">
+    <div class="max-w-900 mx-auto">
+      <h1>Week 3: Interviewing & Shoot in Castilla</h1>
+    </div>
+  </section>
+
+  <!-- Week Content -->
+  <div class="week-detail">
+
+    <!-- Main Content -->
+    <div class="week-detail-content">
+      <!-- Three pictures before the overview -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/7.jpeg" alt="Week 3 features" class="w-full h-48 object-cover">
+        </figure>
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/8.jpeg" alt="Code review" class="w-full h-48 object-cover">
+        </figure>
+        <figure class="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition">
+          <img src="../assets/images/9.jpeg" alt="Problem solving" class="w-full h-48 object-cover">
+        </figure>
+      </div>
+
+      <p>
+        In Week 3 of my internship, we had the opportunity to visit Castilla with Miss Almira to shoot a documentary focusing on their long-standing tradition of making reed brooms. During our visit, we were able to witness the entire process firsthand from selecting and preparing the reeds to the intricate weaving techniques used to craft each broom. We also learned about the different materials involved and how each step contributes to the final product. It was fascinating to see how this traditional craft has been preserved through generations, reflecting the town’s rich cultural heritage and the skill and dedication of the local artisans. The experience gave us a deeper appreciation for the art of broom-making and the community that keeps this tradition alive.      </p>
+    </div>
+
+    <!-- Navigation to Other Weeks -->
+    <div class="flex justify-between mt-12 pt-8 border-t-2 border-gray-200">
+      <a href="week2.html" class="btn btn-secondary">← Week 2</a>
+      <a href="week4.html" class="btn btn-primary">Week 4 →</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white mt-20">
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2024 Francisco's Internship Documentation. All rights reserved.</p>
+      <p>Last Updated: January 2024</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-to-top" class="hidden fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition z-40">
+    ↑
+  </button>
+
+  <!-- Scripts -->
+  <script src="../js/main.js"></script>
+</body>
+</html>
